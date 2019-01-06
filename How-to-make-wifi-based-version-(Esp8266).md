@@ -16,10 +16,14 @@ Both modules (Atmega32U4 + Esp8266) should be connected together as shown in the
 
 ![wiring image](https://i.imgur.com/9G9iSy0.png)
 
+![wiring_image_2](https://i.imgur.com/Av7wyBD.png)
+
 The image below shows how two 3.6V zener diodes can be used instead of voltage regulator (they go from 5V pin of CJMCU into VCC of Esp that expects 3.3V). 
 >Btw lack of isolation on the image below is bad practice (heatshrink tubes could be used). It also has 2 resistors that are not used in Seytonic's video but I added them because of [wiring diagram](https://i.imgur.com/yjhsmQZ.jpg) found online (I guess CH_PD resistor allows to reset the board by connecting it to GND, without the resistor it would be also directly connected with VCC).
 
 ![wiring image zener diodes](https://i.imgur.com/uLOBnLO.png)
+
+![wiring image zener diodes 2](https://i.imgur.com/tAlUkfq.png)
 
 
 Make sure that the GPIO 0 pin of Esp8266 is connected to ground, it is necessary to flash Esp8266 with new code, after the flashing/programming process is done it should be disconnected.
