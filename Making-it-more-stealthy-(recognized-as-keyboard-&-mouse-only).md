@@ -12,7 +12,6 @@
 - PC won't know that it's an Arduino
 - PC won't recognize it as multiple devices
 - Possibly lower set up time after first plug-in on the new machine (need a proof though, didn't test it enough)
-- Gets reliability comparable with the original HAK5 rubber ducky  
 
 Before:
 ![image-before](https://i.imgur.com/Hni9tXv.png)
@@ -37,7 +36,8 @@ After:
 
 
 # **Parts required**  
-- Arduino UNO (or clone, I used Sintron UNO) + standard USB cable for it
+- Arduino UNO (or clone, I used Sintron UNO) + standard USB cable for it 
+> Arduino Pro Micro also can be used (using its' SPI pins)
 - 6 Clips/hooks like [these](https://www.aliexpress.com/item/10pcs-lot-20cm-Test-probe-jumper-wire-cable-with-Hook-pulg-Clip-SMD-IC-Logic-Analyzer/32862677867.html) (to grab the pins without soldering)
 - 6 Male to male jumper wires
 
