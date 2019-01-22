@@ -49,21 +49,21 @@ The tutorial presents the whole process in detailed way but only for the bluetoo
 7. Optionally the USB type A connector could be soldered to the USB OTG adapter and stabilized with hot glue as displayed on the pictures below.
 > By wiping the hot glue with a finger you could get rid of the hot glue excess (the connector at the bottom of the picture had its glue "wiped" so it's not so bulky unlike the other two connectors above it). Pictures don't show it clearly but the hot glue is also added on the other side of the connectors. **If you look at the OTG adapter it has 4 flexible golden metal parts for each pin. Avoid soldering the USB type A connector to it because it may create serious safety issue. During tests I found out that if it's soldered to these flexible parts and both parts are squized together then some shortage occurs and the connector gets extremely hot (the device also doesn't work in such case). Take a look at images for the proper positioning.**
 
-![](http://i.imgur.com/rwbGNvQ.jpg)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_1.jpeg)
 
-![](http://i.imgur.com/GhOuCLn.png)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_2.png)
 
-![](http://i.imgur.com/F3n9h1s.jpg)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_3.jpg)
 
-![](http://i.imgur.com/vqzpYiD.jpg)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_4.jpg)
 
-![](http://i.imgur.com/mnR4kfK.jpg)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_5.jpg)
 
-![](http://i.imgur.com/QPFaG62.jpg)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_6.jpg)
 
-![](http://i.imgur.com/wjSBxaS.jpg)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_7.jpg)
 
-![](http://i.imgur.com/d6zqpAj.jpg)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_8.jpg)
 
 
 
@@ -76,9 +76,9 @@ AT+PIN1234
 > The commands and the script mentioned above will set the name of the bluetooth module to "yourname" and its pin to "1234". Note that the pin has to consist of 4 digits. If everything goes right you should get "OKsetname" and "OKsetpin" responses.
 4. Upload the main sketch.
 
-![](http://i.imgur.com/EKH4JhM.png)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_9.png)
 
-![](http://i.imgur.com/AFmjLLG.png)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_10.png)
 
 
 
@@ -92,9 +92,9 @@ Install the app on your mobile from the [Google Play Store](https://play.google.
 > This step isn't necessary to test and develop the application, MIT provides comfortable quick update system which automatically lets the user to preview application while changing its components. If you'd like to modify the source then instead of clicking on "Build" click on "Connect -> AI Companion" instead and also scan the QR code but this time it will show preview of the app on your mobile and respond in real-time to any changes you make using MIT App inventor 2.
 4. Complete the installation process and the project should be functional.
 
-![](http://i.imgur.com/O2RVH0X.png)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_11.png)
 
-![](http://i.imgur.com/Hz8uInl.png)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_12.png)
 
-![](http://i.imgur.com/Pjwmz56.png)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_13.png)
 
