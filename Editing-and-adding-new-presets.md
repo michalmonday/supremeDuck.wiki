@@ -1,3 +1,5 @@
+**Currently presets can be added/edited/removed through "Manage Presets" category in the mobile app so the steps below are not required.**  
+  
 1. Download the [MIT AI2 project](https://github.com/michalmonday/supremeDuck/blob/master/source/supremeDuck.aia).  
 2. Go to [app inventor website](http://ai2.appinventor.mit.edu) and register (it's free).  
 3. Import the project which was downloaded earlier by using top navigation bar. Click at: "Projects -> Import project (.aia) from my computer"  
