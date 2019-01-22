@@ -14,10 +14,10 @@
 - Possibly lower set up time after first plug-in on the new machine (need a proof though, didn't test it enough)
 
 Before:
-![image-before](https://i.imgur.com/Hni9tXv.png)
+![image-before](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_1.png)
 
 After:
-![image-after](https://i.imgur.com/BIhvIzY.png?1)
+![image-after](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_2.png)
 
 > I used [USBDeview](https://www.nirsoft.net/utils/usb_devices_view.html) program to see how it's recognized by PC
 
@@ -64,20 +64,20 @@ Additional aim of this guide is to make it easy to repeat/revert this process in
 1. Make copy of arduino folder located at: Arduino/hardware/arduino/avr/cores
 2. Rename the copy to arduino_hid_only.  
 
-![image-arduino_hid_only](https://i.imgur.com/oJ7u4SR.png)
+![image-arduino_hid_only](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_3.png)
 
 3. Open the newly renamed folder and open USBCore.cpp file.
 4. Comment out the lines marked on the 2 images below.
 
-![image-one](https://i.imgur.com/jstHoOw.png)  
+![image-one](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_4.png)  
 
-![image-two](https://i.imgur.com/089UcsT.png)  
+![image-two](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_5.png)  
 
 5. Save the file.
 
 6. Open board.txt file located at Arduino-installation-folder/hardware/arduino/avr
 
-![image-boards-txt](https://i.imgur.com/7at8U8n.png)
+![image-boards-txt](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_6.png)
 
 > I used Notepad++ for editing which shows index of each line so desired text is easier to find. You could make a backup of the file in case if something goes wrong. 
 
@@ -118,17 +118,17 @@ Additional aim of this guide is to make it easy to repeat/revert this process in
 
 8. Locate the text selected on the image below.
 
-![image-text](https://i.imgur.com/sTljQUe.png)
+![image-text](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_7.png)
 
 9. Paste the previously copied text under it so it looks like:
 
-![image-text](https://i.imgur.com/uuFRTUc.png)
+![image-text](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_8.png)
 
 10. Save the file.
 
 11. After re-launching Arduino IDE you should see the following options available:
 
-![image-options](https://i.imgur.com/R85rdEh.png)
+![image-options](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_9.png)
 
 > Don't just close 1 of the opened Arduino sketches, make sure that all sketches are closed and then run Arduino again to see the change.
 
@@ -136,7 +136,7 @@ Additional aim of this guide is to make it easy to repeat/revert this process in
 
 12. Open programmers.txt file located in the same folder.
 
-![image-programmers-txt](https://i.imgur.com/ToOD2A0.png)
+![image-programmers-txt](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_10.png)
 
 13. Copy the following text.
 
@@ -160,15 +160,15 @@ Additional aim of this guide is to make it easy to repeat/revert this process in
 
 14. Locate the selected text on the image below.
 
-![image-text](https://i.imgur.com/QC3jvC0.png)
+![image-text](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_11.png)
 
 15. **Replace** the located text with the previously copied one, so it should looks like this:
 
-![image-text](https://i.imgur.com/rc9VzeY.png)
+![image-text](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_12.png)
 
 16. After re-launching Arduino IDE you should see the following options available:
 
-![image-options](https://i.imgur.com/6JPGHKQ.png)
+![image-options](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_13.png)
 
 17. Prepare the programmer
 - Connect Arduino Uno to PC (it will become the programmer) 
@@ -179,33 +179,33 @@ Additional aim of this guide is to make it easy to repeat/revert this process in
 - Disconnect the Arduino Uno from PC 
 
 18. Connect the target board (e.g. supremeDuck) to the newly created programmer (Arduino UNO) using the wiring below.
-![wiring-image](https://i.imgur.com/SxmFH34.png)
+![wiring-image](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_14.png)
 
 > Use 3.3V pin if your board is running on 3.3V (e.g. Pro Micro 8Mhz or Malduino Elite). More detailed wiring info and alternative picture: https://schou.dk/linux/arduino/isp/
 
-![wiring-image-practical](https://i.imgur.com/hV02NtA.jpg)
+![wiring-image-practical](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_15.jpg)
 
-![wiring-image-practical-2](https://i.imgur.com/idTCfw4.jpg)
+![wiring-image-practical-2](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_16.jpg)
 
 
 > I used tape to keep the connectors in the same arrangement for future uploads.
 
 
-![wiring-image-connectors](https://i.imgur.com/EpkdnvX.jpg)
+![wiring-image-connectors](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_17.jpg)
 
 19. Connect Arduino Uno to PC and choose the options shown below.
  
-![image-settings](https://i.imgur.com/knWaSsS.png)
+![image-settings](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_18.png)
 
 20. Make sure that the wiring is correct and click Sketch->Upload Using Programmer.
 
-![image-upload](https://i.imgur.com/poKOOva.png)
+![image-upload](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_19.png)
 
 > If there is a problem with uploading process and there is no firm connection between 2 boards (e.g. using of tied cables instead of clips or solder) then most likely it's a connection problem.
 
 21. After uploading process is completed all the leds should be emmiting steady light.
 
-![image-light](https://i.imgur.com/zr3L9EK.jpg)
+![image-light](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_20.jpg)
 
 22. Disconnect Arduino Uno, disconnect clips from the supremeDuck.
 
@@ -221,6 +221,6 @@ Additional aim of this guide is to make it easy to repeat/revert this process in
 
 2. Pick the options shown on the image below and press "Burn bootloader".
 
-![image-burn-bootloader](https://i.imgur.com/6wogjak.png)
+![image-burn-bootloader](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/making_it_stealthy_guide/stealthy_guide_21.png)
 
 3. After the process is completed the device should be able to be programmed by USB like it was before.
