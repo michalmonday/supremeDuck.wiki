@@ -14,5 +14,10 @@ Additionally, it was necessary to untick the "Use smart quotes and dashes" in th
 
 ![disable smart quotes image](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/macOS_setup/disable_smart_quotes.png)  
 
-I noticed that the "UK - gb" encoding worked well with "**British - PC**" macOS setting, but worked bad when "British" (without " - PC") was picked. The "US" encoding of supremeDuck worked well with the "**U.S.**" setting of the Mac.  
+I noticed that the "UK - gb" encoding worked alright (not perfect) with "**British - PC**" macOS setting, but worked bad when "British" (without " - PC") was picked. The "US" encoding of supremeDuck worked well with the "**U.S.**" setting of the Mac.  
 ![working settings image](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/macOS_setup/working_settings.png)  
+
+US encoding appears to type all characters well.  
+UK - gb encoding types few incorrectly e.g. backslash, for that reason **"Set wallpaper" doesn't work with it**...  
+[More info about it](https://apple.stackexchange.com/questions/108269/how-can-i-configure-os-x-mavericks-to-use-a-uk-pc-keyboard-layout)  
+[Potential but not tested solution](http://liyang.hu/osx-british.xhtml)  
