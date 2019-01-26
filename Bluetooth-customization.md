@@ -1,5 +1,11 @@
-Edit (28/05/2018): The latest update (1.05) allows to change the bluetooth name and pin directly from user interface (Categories -> Settings).
+Bluetooth and wifi credentials can be changed directly from user interface (Categories -> Settings). The device must be turned on and connected to the app. 
 
+![bluetooth image](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/credentials_customisation/bluetooth_customisation.png)  
+
+![wifi image](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/credentials_customisation/wifi_customisation.png)  
+
+
+**Old way**  
 The whole process is presented in the following video:  
 [Video presentation](https://www.youtube.com/watch?v=KsuUSxYfdU8&index=4&list=PLnVVAaZSdNGtcMunS1_Wy3smTZLlzIaV2)
 
