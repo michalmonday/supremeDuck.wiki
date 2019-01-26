@@ -10,7 +10,7 @@ After that another popup appeared where I picked **ISO (European)**
 
 ![keyboard type image](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/macOS_setup/keyboard_type.png)
 
-Additionally, it was necessary to untick the "Use smart quotes and dashes" in the "Keyboard -> Text" menu that can be accessed by clicking on the language flag on the macOS "Start menu" and clicking "Open Keyboard Preferences". That is necessary because otherwise it would type "curly/smart" quotes (not working well with bash) instead of straight ones.  
+Additionally, it was necessary to **untick the "Use smart quotes and dashes"** in the "Keyboard -> Text" menu that can be accessed by clicking on the language flag on the macOS "Start menu" and clicking "Open Keyboard Preferences". That is necessary because otherwise it would type "curly/smart" quotes (not working well with bash) instead of straight ones.  
 
 ![disable smart quotes image](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/macOS_setup/disable_smart_quotes.png)  
 
