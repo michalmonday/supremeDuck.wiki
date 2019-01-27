@@ -2,7 +2,7 @@ Make sure that both softwares are updated (Arduino code and Android application)
 
 # Updating Arduino:  
 1. Download [Arduino IDE](https://www.arduino.cc/en/Main/Software). (It's free and no registration is required.)  
-2. Open [this code](https://github.com/michalmonday/supremeDuck/blob/master/source/supremeDuck.ino) in Arduino IDE.  
+2. Download [this folder](https://github.com/michalmonday/supremeDuck/tree/master/source/supremeDuck) and open supremeDuck.ino in Arduino IDE. (It may be easier to download/clone the whole repository rather than downloading each file from that folder separately.    
 3. Pick: "Tools -> Board -> Arduino Leonardo".  
 4. Make sure the device is connected to PC and pick: "Tools -> Port -> COM X (Arduino Leonardo)".  
 5. Upload the code by clicking the "Upload" button in the top left corner.  
