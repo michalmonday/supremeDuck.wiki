@@ -75,6 +75,7 @@ There are many different Linux distro's so it is not as straightforward as it is
 
 ### Youtube  
 ```bash
+CTRL ALT t  
 xdg-open "http://www.youtube.com/embed/P86TQNi9LH0?rel=0&autoplay=1" &
 sleep 0.5 ; 
 exit
@@ -82,6 +83,7 @@ exit
 
 ### Download and execute  
 ```bash
+CTRL ALT t  
 wget "https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/hosted_files/download%20and%20execute%20files/Panda%20gif.gif" -O "Panda gif.gif" ; 
 xdg-open "Panda gif.gif" &
 sleep 0.5 ; 
@@ -93,6 +95,7 @@ One-liner made of few commands to make sure it works with any distro, but split 
 
 Ordered to set wallpaper on: Lubuntu 18.10, LXDE based ones, Ubuntu, Mint.  
 ```bash
+CTRL ALT t  
 wget "https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/hosted_files/wallpapers/Trollface%20-%20U%20mad.jpg" -O "Trollface - U mad.jpg"  && 
 f=$HOME"/Trollface - U mad.jpg"; 
 pcmanfm-qt -w "$f" --desktop-off ; pcmanfm-qt --desktop & 
@@ -107,6 +110,7 @@ https://askubuntu.com/questions/66914/how-to-change-desktop-background-from-comm
 
 ### Website  
 ```bash
+CTRL ALT t  
 xdg-open "https://www.google.com" &
 sleep 0.5 ; 
 exit
