@@ -53,17 +53,17 @@ The tutorial presents the whole process in detailed way but only for the bluetoo
 
 ![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_2.png)
 
-![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_3.jpg)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_3.jpeg)
 
-![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_4.jpg)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_4.jpeg)
 
-![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_5.jpg)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_5.jpeg)
 
-![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_6.jpg)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_6.jpeg)
 
-![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_7.jpg)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_7.jpeg)
 
-![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_8.jpg)
+![](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/tutorial_images/tutorial_8.jpeg)
 
 
 
