@@ -12,6 +12,9 @@
 - [Seytonic - MalDuino: How It's Made](https://www.youtube.com/watch?v=856D92qWpYo)  
 - [SparkFun - Hot Air Rework with David Stillman](https://www.youtube.com/watch?v=9D0oTGeheBA)  
 - [SMD soldering practice set](https://www.aliexpress.com/item/CD4017-Rotating-LED-SMD-NE555-Soldering-Practice-Board-DIY-Kit-Fanny-Skill-Training-Electronic-Suit/32812908140.html)  
+- [Similar projects schematics](https://github.com/michalmonday/supremeDuck/blob/master/resources/repository%20stuff/PCBs/Wifi/RESOURCES.md) 
+> These schematics is what I used when designing the PCB, it is not really needed for quick building of it, but it's useful when trying to modify the design or create new one "from scratch".  
+
 
 ### Parts required:  
 All parts are 0603 except zener diodes that are 1206 (I couldn't find smaller ones that would provide as much current).  
