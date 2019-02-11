@@ -21,7 +21,7 @@ All parts are 0603 except zener diodes that are 1206 (I couldn't find smaller on
 - [PCB](https://easyeda.com/michalmonday17/supremeduck_wifi)  
 > I recommend using [OSH Park](https://oshpark.com/), for $3.40 (including shipping) they delivered the  3 copies of the first version in 18 days.  
 - [Esp-12F](https://www.aliexpress.com/item/Free-shipping-10pcs-ESP8266-serial-WIFI-wireless-module-wireless-transceiver/2037396994.html)  
-- [Atmega32U4-MU](https://www.aliexpress.com/snapshot/0.html?spm=a2g0s.9042311.0.0.14ee4c4dWwNUs7&orderId=507736819352762&productId=32941823450) (the most expensive of the parts, you could as well buy Arduino Pro Micro and desolder the chip, this way you'd also get some LEDs or 22-Ohm resistors)    
+- [Atmega32U4-MU](https://www.aliexpress.com/item/5pcs-100-new-original-ATMEGA32U4-MU-ATMEGA32U4MU-ATMEGA32U4-MEGA32U4-QFN44/32941823450.html) (the most expensive of the parts, you could as well buy Arduino Pro Micro and desolder the chip, this way you'd also get some LEDs or 22-Ohm resistors)    
 - [Zener diodes](https://www.aliexpress.com/item/100PCS-BZT52C3V6-3-6V-W4-SOD123-1206/32962410157.html?spm=a2g0s.9042311.0.0.27424c4dC2BrfB) (2x BZT52C3V6 3.6V 0.5W 1206)  
 - [Resistors](https://www.aliexpress.com/item/100pcs-0603-SMD-1-8W-chip-resistor-resistors-0-ohm-10M-0R-1K-4-7K-4K7/32847135098.html) 
     - 2x 22-Ohm (for USB data lines) 
