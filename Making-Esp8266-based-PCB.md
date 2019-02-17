@@ -39,7 +39,7 @@ All parts are 0603 except zener diodes that are 1206 (I couldn't find smaller on
     - ["USB-07 C183610"](https://lcsc.com/product-detail/USB-Connectors_USB-07_C183610.html) by SOFNG  
     - alternatively standard "through-hole" connector (that does not get as deep into the board as 3 options above)  
 > I ordered few different types of connectors, so once they arrive I'll update which fits best.  
-- [LEDs](https://www.aliexpress.com/item/5-Colors-x20-Pcs-100pcs-SMD-0603-LED-DIY-Kit-Super-Bright-Red-Green-Blue-Yellow/32888575577.html) (personally I'm going to use blue one as the main LED and most likely green for TX and RX leds)  
+- [LEDs](https://www.aliexpress.com/item/5-Colors-x20-Pcs-100pcs-SMD-0603-LED-DIY-Kit-Super-Bright-Red-Green-Blue-Yellow/32888575577.html) (personally I'm going to use green one as the main LED and most likely yellow for TX and RX leds)  
 - toothpick (for placing solder paste on the PCB)  
 
 ...to be continued when I test and assemble the revised version of the PCB
