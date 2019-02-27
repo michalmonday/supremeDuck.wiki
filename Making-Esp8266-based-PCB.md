@@ -1,3 +1,8 @@
+### Video
+Assembling the parts together:
+https://www.youtube.com/watch?v=lb6cKvJvXkY
+
+
 ### Resources to get familiar with:  
 - [Tools for Surface Mount Soldering](http://store.curiousinventor.com/guides/Surface_Mount_Soldering/Tools)   
     I use these:  
@@ -32,6 +37,7 @@ All parts are 0603 except zener diodes that are 1206 (I couldn't find smaller on
     - 2x 1uF  
     - 1x 0.1uf(100nF)   
 - [Mini switch](https://www.aliexpress.com/item/MINI-micro-Slide-Switch-On-OFF-2-Position-1P2T-SPDT-Miniature-Horizontal-Slide-Switch-SMD-7/32655484942.html) (#DSC0011)  
+> This switch became hard/expensive to get. I added design with alternative switch that is cheap and common ([MSK-12C02](https://www.aliexpress.com/item/50Pcs-Mini-7-Pin-On-Off-1P2T-SPDT-MSK-12C02-SMD-Toggle-Slide-Switch-For-MP3/32839604589.html))
 - [Oscillator](https://www.aliexpress.com/item/10PCS-16MHZ-CSTCE16M0V53-3-2-1-3-crystal/32451311354.html) (16MHZ CSTCE16M0V53-R0 3.2*1.3 SMD Crystal)  
 - USB 2.0 Male connector (depending on preference)  
     - ["G49"](https://www.aliexpress.com/item/10pcs-lot-USB-2-0-4Pin-A-Type-Male-Plug-SMT-Connector-Black-G49-for-Data/32826261577.html) by LOSUYINE  
@@ -42,4 +48,3 @@ All parts are 0603 except zener diodes that are 1206 (I couldn't find smaller on
 - [LEDs](https://www.aliexpress.com/item/5-Colors-x20-Pcs-100pcs-SMD-0603-LED-DIY-Kit-Super-Bright-Red-Green-Blue-Yellow/32888575577.html) (personally I'm going to use green one as the main LED and most likely yellow for TX and RX leds)  
 - toothpick (for placing solder paste on the PCB)  
 
-...to be continued when I test and assemble the revised version of the PCB
