@@ -1,4 +1,4 @@
-Make sure that both softwares are updated (Arduino code and Android application) otherwise some features may not work as expected. 
+Make sure that both softwares are updated (Arduino code and Android application) otherwise some features may not work as expected. If you have the Wifi based version then make sure to also update the Esp8266 (also referred to as: Esp-12F module).
 
 # Updating Arduino:  
 1. Download [Arduino IDE](https://www.arduino.cc/en/Main/Software). (It's free and no registration is required.)  
@@ -18,5 +18,3 @@ The "Update" button should be available at [Google Play Store](https://play.goog
 Follow the steps from 2 to 6:  
 https://github.com/michalmonday/supremeDuck/wiki/How-to-make-wifi-based-version-(Esp8266)  
 (It is recommended to update Arduino code and mobile application as well.)
-
-
