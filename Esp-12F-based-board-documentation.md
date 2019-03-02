@@ -2,13 +2,14 @@
 * [Concept](#concept)
 * [Function of the switch](#function-of-the-switch)
 * [Wiring](#wiring)
+* [LEDs behaviour](#leds-behaviour)
 * [How to update](#how-to-update)
 * [Compability with other projects](#compability-with-other-projects)
 * [Video of assembling the board](#video-of-assembling-the-board)
 * [EasyEDA project](#easyeda-project)
 * [Parts list](#parts-list)
 * [Resources useful for making such boards](#resources-useful-for-making-such-boards)
-* [Tindie sale](https://www.tindie.com/products/michalmonday/wifi-badusb/)
+* [Tindie sale](https://www.tindie.com/products/michalmonday/wifi-badusb/) 
 
 ## Concept
 The board has 2 main parts:
@@ -34,6 +35,18 @@ The function of the switch is to simplify this process. supremeDuck code already
 Full schematic is available at the [EasyEDA project page](https://easyeda.com/michalmonday17/supremeduck_wifi). The wiring is equivalent to:  
  
 ![wiring_image](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/wifi_guide_images/wifi_supremeDuck_with_switch_bb.png)
+
+# LEDs behaviour
+The blue LED of Esp-12F:  
+- lights up for 1 second at the begining of the supremeDuck code (it shows that the esp code is running properly)  
+- blinks quickly 3 times when it successfully handshakes with Atmega32U4  
+- stays off during normal operation (after 1 sec blink + 3 quick blinks for the handshake)  
+> It also blinks once very quickly when esp is powered (regardless whether it's in normal or programming mode) and blinks rapidly when the bin file is being uploaded to it (using NodeMCU Flasher).  
+
+The green LED near Atmega32U4:
+- lights up for 100ms whenever message was received from the mobile application (e.g. creating constant light effect when mouse is being moved)  
+
+2 Yellow LEDs (TX and RX) are indicators of Atmega32U4 receiving or transmitting data through serial (USB).
 
 ## How to update
 https://github.com/michalmonday/supremeDuck/wiki/How-to-update
