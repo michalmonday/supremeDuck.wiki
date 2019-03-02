@@ -14,6 +14,8 @@ The steps from 3 to 5 are presented in the following video (step 3 starts at 2:2
 # Updating Android app:  
 The "Update" button should be available at [Google Play Store](https://play.google.com/store/apps/details?id=appinventor.ai_michalmonday17.supremeDuck) once new version is released.
 
-
+# Updating Esp8266 (Wifi based version)  
+Follow the steps from 2 to 6: https://github.com/michalmonday/supremeDuck/wiki/How-to-make-wifi-based-version-(Esp8266)
+(It is recommended to update Arduino code and mobile application as well.)
 
 
