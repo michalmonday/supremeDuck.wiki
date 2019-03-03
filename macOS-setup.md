@@ -1,6 +1,6 @@
 When I tested it on macOS 10.12 the popup appeared just after plugging-in the device.  
 
-![press key instruction image](https://raw.githubusercontent.com/files/master/supremeDuck/master/resources/repository%20stuff/macOS_setup/press_key_instruction.png)   
+![press key instruction image](https://raw.githubusercontent.com/files/master/supremeDuck/resources/repository%20stuff/macOS_setup/press_key_instruction.png)   
 
 It required me to press the backslash (\\) key which I did using "Plain text" category.
 
