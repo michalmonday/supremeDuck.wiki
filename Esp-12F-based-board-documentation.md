@@ -26,15 +26,15 @@ If you are familiar with [wifi_ducky](https://github.com/spacehuhn/wifi_ducky) p
 
 The function of the switch is to simplify this process. supremeDuck code already contains the "separate/special" code that is required to flash the Esp-12F, and runs it when the switch is turned into "Prog" position while powering the device. With the switch, update of Esp-12F code looks like this:
 1. Switch is set to "Prog" side (when device is unplugged).  
-![switch image prog](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/PCBs/Wifi/switch_prog.jpg)
+![switch image prog](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/Wifi/switch_prog.jpg)
 2. Upload of Esp-12F [bin file](https://github.com/michalmonday/supremeDuck/blob/master/source/Esp8266%20version%20stuff/Esp8266.bin) through [NodeMCU Flasher](https://github.com/nodemcu/nodemcu-flasher).  
 3. Switch is set back to "Work" side (when device is unplugged).  
-![switch image work](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/PCBs/Wifi/switch_work.jpg)
+![switch image work](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/Wifi/switch_work.jpg)
 
 ## Wiring
 Full schematic is available at the [EasyEDA project page](https://easyeda.com/michalmonday17/supremeduck_wifi). The wiring is equivalent to:  
  
-![wiring_image](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/wifi_guide_images/wifi_supremeDuck_with_switch_bb.png)
+![wiring_image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/wifi_guide_images/wifi_supremeDuck_with_switch_bb.png)
 
 # LEDs behaviour
 The blue LED of Esp-12F:  
@@ -94,7 +94,7 @@ https://www.youtube.com/watch?v=lb6cKvJvXkY
 
 ## EasyEDA project
 https://easyeda.com/michalmonday17/supremeduck_wifi  
-![image easyeda design](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/PCBs/Wifi/easyeda_design.png)
+![image easyeda design](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/Wifi/easyeda_design.png)
 
 ## Parts list  
 All parts are 0603 except zener diodes that are 1206 (I couldn't find smaller ones that would provide as much current).  
