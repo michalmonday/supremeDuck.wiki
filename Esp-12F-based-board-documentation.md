@@ -1,3 +1,5 @@
+![switch image prog](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/Wifi/front_back.png)
+
 ## List of contents
 * [Concept](#concept)
 * [Function of the switch](#function-of-the-switch)
