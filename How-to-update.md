@@ -18,4 +18,4 @@ The "Update" button should be available at [Google Play Store](https://play.goog
 # Updating Wifi based version 
 Follow the steps from 2 to 6:  
 https://github.com/michalmonday/supremeDuck/wiki/How-to-make-wifi-based-version-(Esp8266)  
-(It is recommended to update Arduino code and mobile application as well.)
+(It is recommended to update mobile application as well.)
