@@ -1,6 +1,7 @@
 Make sure that both softwares are updated (Arduino code and Android application) otherwise some features may not work as expected. If you have the Wifi based version then make sure to also update the Esp8266 (also referred to as: Esp-12F module).
 
 # Updating Arduino  
+> If you're using Wifi based version just head straight to [Updating Wifi based version](#updating-wifi-based-version)
 1. Download [Arduino IDE](https://www.arduino.cc/en/Main/Software). (It's free and no registration is required.)  
 2. Download [this folder](https://github.com/michalmonday/supremeDuck/tree/master/source/supremeDuck) and open supremeDuck.ino in Arduino IDE. (It may be easier to download/clone the whole repository rather than downloading each file from that folder separately.    
 3. Pick: "Tools -> Board -> Arduino Leonardo".  
