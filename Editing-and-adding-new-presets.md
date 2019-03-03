@@ -5,11 +5,11 @@ Currently presets can be added/edited/removed through "Manage Presets" category 
 windows_variation,linux_variation,mac_variation  
 This way you can add commands/programs differently for other systems.
 
-![image](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/manage_presets/manage_presets_2.png)  
+![image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/manage_presets/manage_presets_2.png)  
   
   
   
-![image_2](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/manage_presets/manage_presets.png)
+![image_2](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/manage_presets/manage_presets.png)
 
 **Old way**  
 1. Download the [MIT AI2 project](https://github.com/michalmonday/supremeDuck/blob/master/source/supremeDuck.aia).  
