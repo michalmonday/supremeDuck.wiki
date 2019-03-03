@@ -132,4 +132,4 @@ All parts are 0603 except zener diodes that are 1206 (I couldn't find smaller on
 - [Seytonic - MalDuino: How It's Made](https://www.youtube.com/watch?v=856D92qWpYo)  
 - [SparkFun - Hot Air Rework with David Stillman](https://www.youtube.com/watch?v=9D0oTGeheBA)  
 - [SMD soldering practice set](https://www.aliexpress.com/item/CD4017-Rotating-LED-SMD-NE555-Soldering-Practice-Board-DIY-Kit-Fanny-Skill-Training-Electronic-Suit/32812908140.html)  
-- [Similar projects schematics](https://github.com/michalmonday/supremeDuck/blob/master/resources/repository%20stuff/PCBs/Wifi/RESOURCES.md) 
+- [Similar projects schematics](https://github.com/michalmonday/files/blob/master/supremeDuck/resources/repository%20stuff/PCBs/Wifi/RESOURCES.md) 
