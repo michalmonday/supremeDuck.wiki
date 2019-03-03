@@ -26,7 +26,7 @@ From my experience it is much better to use thin [30AWG wires](https://www.aliex
 
 If the Atmega32u4 board operates on 5V (instead of 3.3V) then a [voltage step-down module](https://www.aliexpress.com/item/High-Quality-5PCS-5V-to-3-3V-For-DC-DC-Step-Down-Power-Supply-Buck-Module/32774098119.html) or 2x [3.6V 0.5W Zener diodes](https://www.ebay.co.uk/itm/Zener-Diode-BZX55C-2V-to-75V-0-5W-Pack-of-10-or-20/160784709135) are required. The wiring image below shows how the wiring should look like using 2 Zener diodes.
 
-![wiring image](https://raw.githubusercontent.com/michalmonday/supremeDuck/master/resources/repository%20stuff/wifi_guide_images/wifi_supremeDuck_with_switch_bb.png)  
+![wiring image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/wifi_guide_images/wifi_supremeDuck_with_switch_bb.png)  
 
 ### 2. Open the supremeDuck.ino code in Arduino IDE (make sure to download the [whole folder](https://github.com/michalmonday/supremeDuck/blob/master/source/supremeDuck/supremeDuck.ino), I suggest to download/clone the whole repository), uncomment line shown below and upload the code.  
 The line to uncomment is:
