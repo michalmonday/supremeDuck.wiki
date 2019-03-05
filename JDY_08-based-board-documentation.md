@@ -8,6 +8,7 @@
 * [How to update](#how-to-update)
 * [EasyEDA project](#easyeda-project)
 * [Parts list](#parts-list)
+* [Resources useful for making such boards](#resources-useful-for-making-such-boards)
 
 ## Concept
 The board has 2 main parts:
@@ -62,3 +63,6 @@ All parts are 0603.
 - [USB 2.0 Male connector](https://www.aliexpress.com/item/Free-shipping-50pcs-lot-USB-2-0-AM-connector-4pin-USB-jack-180degree-Sink-SMT/1923995230.html) (it has to go deep just as the one from the link)   
 - [LEDs](https://www.aliexpress.com/item/5-Colors-x20-Pcs-100pcs-SMD-0603-LED-DIY-Kit-Super-Bright-Red-Green-Blue-Yellow/32888575577.html) (green - Atmega32U4 LED_BUILTIN, blue - JDY_08 connection status)  
 - toothpick (for placing solder paste on the PCB)  
+
+## Resources useful for making such boards  
+https://github.com/michalmonday/supremeDuck/wiki/Resources-useful-for-making-PCBs
