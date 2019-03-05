@@ -11,6 +11,7 @@
 * [EasyEDA project](#easyeda-project)
 * [Parts list](#parts-list)
 * [Resources useful for making such boards](#resources-useful-for-making-such-boards)
+* [Tindie sale](https://www.tindie.com/products/michalmonday/ble-badusb-jdy-08/)
 
 ## Concept
 The board has 2 main parts:
