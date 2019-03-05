@@ -63,7 +63,13 @@ MO = pin 16 of Arduino Pro Micro
 MI = pin 14  
 SCK = pin 15  
 
-The switch also can be reprogrammed to do something different, it connects pin 3 of Arduino Pro Micro with GND when it's switched towards "Prog" (it should be used as [INPUT_PULLUP](https://www.arduino.cc/en/Tutorial/DigitalInputPullup)).  
+The switch also can be reprogrammed to do something different, it connects pin 3 of Arduino Pro Micro with GND when it's switched towards "Prog" (it should be used as [INPUT_PULLUP](https://www.arduino.cc/en/Tutorial/DigitalInputPullup)). For example: 
+```cpp
+pinMode(3, INPUT_PULLUP);
+if (digitalRead(3) == LOW ) { 
+// switch_on, programming mode
+}
+```
 
 ## EasyEDA project
 https://easyeda.com/michalmonday17/supremeduck_jdy-08  
