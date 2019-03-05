@@ -6,6 +6,8 @@
 * [Wiring](#wiring)
 * [LEDs behaviour](#leds-behaviour)
 * [How to update](#how-to-update)
+* [Issues](#issues)  
+* [Additional info](#additional-info)
 * [EasyEDA project](#easyeda-project)
 * [Parts list](#parts-list)
 * [Resources useful for making such boards](#resources-useful-for-making-such-boards)
@@ -36,6 +38,17 @@ Both leds blink after pluggin-in the device (green LED showing that the code is 
 
 ## How to update
 https://github.com/michalmonday/supremeDuck/wiki/How-to-update
+
+## Issues  
+I've had problem setting the password for pairing, for that reason it is not protected by password/pin. There is option to change the password through application which will activate the password authentication (disabled by default), you can try it yourself, if it works - it works, if it doesn't and you can't connect anymore with the module then it is necessary to use AT command (AT+ISCEN0) to disable password authentication. Let me know on discord (michalmonday#3687) in case of troubles and we'll most likely fix it.
+
+## Additional info
+JDY-10 is smaller and works exactly the same (from the perspective of this project) as JDY-08, I'm waiting for the JDY-10 based PCB to arrive (it's smaller but doesn't have a switch).  
+
+JDY-08 module does not expect \r\n (carriage return and new line bytes) at the end of AT commands.  
+JDY-10 does expect \r\n.  
+(It means that "No line ending" option has to be picked in serial monitor for JDY-08 and "Both NL & CR" option has to be picked for JDY-10)  
+The default baud rate of both modules is 115200 which is perfect for "Serial1" (RX,TX) of Arduino Pro Micro.  
 
 ## EasyEDA project
 https://easyeda.com/michalmonday17/supremeduck_jdy-08  
