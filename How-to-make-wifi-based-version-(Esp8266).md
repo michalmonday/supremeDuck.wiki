@@ -1,3 +1,5 @@
+> If you'd like to create a better looking version you could check the [documentation](https://github.com/michalmonday/supremeDuck/wiki/Esp-12F-based-board-documentation) of Esp-12F based board I designed. It includes all essential resources needed to build it yourself but requires more equipment and effort than this version.
+
 ### 1. Get/assemble the hardware. 
 Previously the hardware was the same as in spacehuhn's [wifi_ducky](https://github.com/spacehuhn/wifi_ducky) (as shown in the Seytonic's [video](https://www.youtube.com/watch?v=Utq4C9S3-uI)). Currently I suggest to use slightly different setup (with an additional switch and different wiring) to make installation/updating easier.  
 
