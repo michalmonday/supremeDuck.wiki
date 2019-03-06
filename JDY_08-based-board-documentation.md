@@ -11,7 +11,7 @@
 * [EasyEDA project](#easyeda-project)
 * [Parts list](#parts-list)
 * [Resources useful for making such boards](#resources-useful-for-making-such-boards)
-* [Tindie sale](https://www.tindie.com/products/michalmonday/ble-badusb-jdy-08/)
+* [Tindie sale](#tindie-sale)
 
 ## Concept
 The board has 2 main parts:
@@ -100,3 +100,7 @@ All parts are 0603.
 
 ## Resources useful for making such boards  
 https://github.com/michalmonday/supremeDuck/wiki/Resources-useful-for-making-PCBs
+
+## Tindie sale
+https://www.tindie.com/products/michalmonday/ble-badusb-jdy-08/  
+<a href="https://www.tindie.com/stores/michalmonday/?ref=offsite_badges&utm_source=sellers_michalmonday&utm_medium=badges&utm_campaign=badge_medium"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-mediums.png" alt="I sell on Tindie" width="150" height="78"></a>
