@@ -7,11 +7,12 @@
 * [LEDs behaviour](#leds-behaviour)
 * [How to update](#how-to-update)
 * [Compability with other projects](#compability-with-other-projects)
+* [Additional info](#additional-info)
 * [Video of assembling the board](#video-of-assembling-the-board)
 * [EasyEDA project](#easyeda-project)
 * [Parts list](#parts-list)
 * [Resources useful for making such boards](#resources-useful-for-making-such-boards)
-* [Tindie sale](https://www.tindie.com/products/michalmonday/wifi-badusb/) 
+* [Tindie sale](#tindie-sale) 
 
 ## Concept
 The board has 2 main parts:
@@ -96,6 +97,20 @@ You can notice that the code is very similar to the ones used in wifi_ducky for 
 **Side note:**  
 The purpose of the switch on the board is to automatically run the code above without the need to upload it when we want to reflash the Esp, that is implemented in the supremeDuck code. I suggested to use [the same method](https://github.com/spacehuhn/wifi_ducky/issues/96) in wifi_ducky but I don't know if it will be added. You can implement it yourself though, the suggestion includes all the instructions on how to modify the "arduino_wifi_duck.ino" from wifi_ducky project.
 
+## Additional info
+The MO, MI and SCK pins can be used as I/O pins on Arduino Pro Micro  
+MO = pin 16 of Arduino Pro Micro  
+MI = pin 14  
+SCK = pin 15  
+
+The switch also can be reprogrammed to do something different, it connects pin 3 of Arduino Pro Micro with GND when it's switched towards "Prog" (it should be used as [INPUT_PULLUP](https://www.arduino.cc/en/Tutorial/DigitalInputPullup)). For example: 
+```cpp
+pinMode(3, INPUT_PULLUP);
+if (digitalRead(3) == LOW ) { 
+// switch_on, programming mode
+}
+```
+
 ## Video of assembling the board
 https://www.youtube.com/watch?v=lb6cKvJvXkY
 
@@ -133,17 +148,8 @@ All parts are 0603 except zener diodes that are 1206 (I couldn't find smaller on
 - toothpick (for placing solder paste on the PCB)  
 
 ## Resources useful for making such boards  
-- [Tools for Surface Mount Soldering](http://store.curiousinventor.com/guides/Surface_Mount_Soldering/Tools)   
-    I use these:  
-    - [858D hot air station](https://www.ebay.co.uk/itm/858D-220V-SMD-Soldering-Desoldering-Station-Hot-Air-Rework-Gun-Tool-3-Nozzles/301966004104)  
-    - [tweezers](https://www.aliexpress.com/item/3PCS-Metal-Non-magnetic-Stainless-Steel-Anti-static-Tweezers-ESD-Plier-for-Jewelry-ICs-SMD-SMT/32411210235.html)  
-    - [flux](https://www.ebay.co.uk/itm/1PCS-YOSKER-951-10ml-Rosin-Flux-Pen-DIY-Solar-Cells-Panels-Electrical-Soldering/272011224292)  
-    - [XG-40 BGA soldering paste](https://www.aliexpress.com/item/Free-shipping-5-PCS-lot-of-XG-Z40-10-cc-machine-welding-flux-free-solder-paste/32486343042.html)  
-    - [0.3mm tin](https://www.aliexpress.com/item/63-37-2-0-Tin-Lead-Melt-Rosin-Core-Solder-0-3-0-4-5-6/32913089177.html)  
+https://github.com/michalmonday/supremeDuck/wiki/Resources-useful-for-making-PCBs
 
-- [GreatScott - From Idea to Schematic to PCB - How to do it easily!](https://www.youtube.com/watch?v=35YuILUlfGs)  
-- [GreatScott - EasyEDA - Free Schematic & PCB Design + Simulation Software Review](https://www.youtube.com/watch?v=SpKK6o4ffts)  
-- [Seytonic - MalDuino: How It's Made](https://www.youtube.com/watch?v=856D92qWpYo)  
-- [SparkFun - Hot Air Rework with David Stillman](https://www.youtube.com/watch?v=9D0oTGeheBA)  
-- [SMD soldering practice set](https://www.aliexpress.com/item/CD4017-Rotating-LED-SMD-NE555-Soldering-Practice-Board-DIY-Kit-Fanny-Skill-Training-Electronic-Suit/32812908140.html)  
-- [Similar projects schematics](https://github.com/michalmonday/files/blob/master/supremeDuck/resources/repository%20stuff/PCBs/Wifi/RESOURCES.md) 
+## Tindie sale
+https://www.tindie.com/products/michalmonday/wifi-badusb/  
+<a href="https://www.tindie.com/stores/michalmonday/?ref=offsite_badges&utm_source=sellers_michalmonday&utm_medium=badges&utm_campaign=badge_medium"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-mediums.png" alt="I sell on Tindie" width="150" height="78"></a>
