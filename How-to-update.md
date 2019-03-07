@@ -1,4 +1,4 @@
-Make sure that both softwares are updated (Arduino code and Android application) otherwise some features may not work as expected. If you have the Wifi based version then make sure to also update the Esp8266 (also referred to as: Esp-12F module).
+Make sure that both softwares are updated (Arduino code and Android application) otherwise some features may not work as expected. If you have the Wifi based version then make sure to also update the Esp8266 (also referred to as: Esp-12F module). If you have bluetooth (HC-06) or BLE (JDY-08, JDY-10) versions then the software of these modules should stay the same.
 
 # Updating Arduino  
 > If you're using Wifi based version just head straight to [Updating Wifi based version](#updating-wifi-based-version)  
