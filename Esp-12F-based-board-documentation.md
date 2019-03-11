@@ -5,6 +5,7 @@
 * [Function of the switch](#function-of-the-switch)
 * [Wiring](#wiring)
 * [LEDs behaviour](#leds-behaviour)
+* [Issues](#issues)
 * [How to update](#how-to-update)
 * [Compability with other projects](#compability-with-other-projects)
 * [Additional info](#additional-info)
@@ -55,6 +56,13 @@ The **green** LED near Atmega32U4:
 
 Correct startup preview:  
 ![startup preview gif](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/Wifi/LEDs_startup.gif)
+
+## Issues
+:zap: Occasional lag spikes in mouse movement especially shortly after connecting with access point.  
+> It seems like it's caused by the Esp-12F itself. I also noticed that the supplying source of the Esp-12F really matters. I ordered Esp-12F boards from 3 different sources. The boards from [this source](https://www.aliexpress.com/item/Free-shipping-10pcs-ESP8266-serial-WIFI-wireless-module-wireless-transceiver/2037396994.html) ("Brand Name: AITEXM ROBOT") were acting very slow, making the device very frustrating to use, almost unusable.    
+  
+:zap: Esp-12F gets quite hot.  
+> It doesn't seem to affect its' operation. I intentionally left this board plugged in for few hours just to make sure it doesn't fail over time due to heat.
 
 ## How to update
 https://github.com/michalmonday/supremeDuck/wiki/How-to-update
