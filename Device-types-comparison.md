@@ -1,5 +1,5 @@
 # Wifi
-:heavy_check_mark: able to run other projects like wifi_ducky or ESPloitV2.  
+:heavy_check_mark: Able to run other projects like wifi_ducky or ESPloitV2.  
 :zap: Occasional lag spikes in mouse movement especially shortly after connecting with access point (it doesn't happen with bluetooth or BLE versions), I'd say it's less reliable than Bluetooth and BLE versions because of that.  
 :zap: More complex updating (requires uploading code to Esp by using NodeMCU Flasher).  
 :zap: Mobile data has to be disabled on the smartphone, meaning that "Preview" feature and in-built web browser use is not straightforward. The same applies to using ducky script presets hosted on Github.  
