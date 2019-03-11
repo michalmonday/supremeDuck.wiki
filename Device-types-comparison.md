@@ -1,0 +1,18 @@
+# Wifi
+:heavy_check_mark: able to run other projects like wifi_ducky or ESPloitV2.  
+:zap: Occasional lag spikes in mouse movement especially shortly after connecting with access point (it doesn't happen with bluetooth or BLE versions), I'd say it's less reliable than Bluetooth and BLE versions because of that.  
+:zap: More complex updating (requires uploading code to Esp by using NodeMCU Flasher).  
+:zap: Mobile data has to be disabled on the smartphone, meaning that "Preview" feature and in-built web browser use is not straightforward. The same applies to using ducky script presets hosted on Github.  
+> These still can be used but mobile data has to be enabled for that and disabled afterwards.  
+![gif](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/Wifi/preview_with_wifi_version.gif)  
+
+# BLE
+:heavy_check_mark: Easy updating (Arduino code + mobile app), BLE module firmware stays untouched.  
+:heavy_check_mark: The boards are small.  
+> JDY-10 based board is smaller than JDY-08 but doesn't have a switch (that can be used to send AT commands conveniently, but it's just an additional feature, not required for operation of supremeDuck in any way).  
+
+:zap: Lack of pairing password.  
+
+# Bluetooth
+:heavy_check_mark: Easy updating (Arduino code only + mobile app), bluetooth module firmware is untouched.   
+:zap: Lack of boards that would actually look neat.  
