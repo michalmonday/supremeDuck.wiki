@@ -122,12 +122,14 @@ if (digitalRead(3) == LOW ) {
 ## Video of assembling the board
 https://www.youtube.com/watch?v=lb6cKvJvXkY
 
+See [this](https://github.com/michalmonday/supremeDuck/wiki/Flashing-bootloader-to-Atmega32U4-using-Arduino-IDE) for additional info about flashing bootloader (useful if you're planning to create similar board yourself).  
+
 **Notes:**  
 It is a good idea to use microscope to check the position of the Atmega32U4 chip before heating it up. Applying the right amount of solder paste, positioning of the chip and getting rid of solder bridges is the biggest challenge when creating these I think. Too much solder paste leads to many solder bridges, not enough solder paste may lead to lack of connection or cold solder join (which is worse than lack of connection) and in such case it may be necessary to re-solder the pins using normal soldering iron. The images below show how the pins should be positioned, it also shows that £10 microscope can be very useful. It is really difficult to see how pins are aligned with naked eye. The structure of solder paste can be noticed, it consists of small "balls", it's very important to wear gloves when handling it because these "balls" get inside the skin and cause serious, permanent health issues.
 
 ![chip position image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/chip_position.jpg)
 
-![chip position image 2](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/chip_position_2.jpg)
+![chip position image 2](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/chip_position_2.jpg)  
 
 ## EasyEDA project
 https://easyeda.com/michalmonday17/supremeduck_wifi  
