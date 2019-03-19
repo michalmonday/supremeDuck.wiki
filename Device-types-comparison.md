@@ -1,3 +1,6 @@
+![image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/boards_comparison_2.jpg)  
+From left: JDY-10 based board (BLE), JDY-10 based board (BLE), HC-06 version with case (Bluetooth), HC-06 version without case (Bluetooth), Esp-12F based board (Wifi), Esp-12F + CJMCU-Beetle (Wifi)
+
 # Wifi
 :heavy_check_mark: Able to run other projects like wifi_ducky or ESPloitV2.  
 :zap: Occasional lag spikes in mouse movement especially shortly after connecting with access point (it doesn't happen with bluetooth or BLE versions), I'd say it's less reliable than Bluetooth and BLE versions because of that.  
@@ -15,4 +18,4 @@
 
 # Bluetooth
 :heavy_check_mark: Easy updating (Arduino code only + mobile app), bluetooth module firmware is untouched.   
-:zap: Lack of boards that would actually look neat.  
+:zap: Lack of boards/devices that would actually look neat.  
