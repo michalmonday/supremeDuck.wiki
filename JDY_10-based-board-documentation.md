@@ -1,6 +1,4 @@
--->>to be updated soon<<--  
-
-![board pics](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/BLE/JDY-10/front_back.png)
+![board pics](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/BLE/JDY-10/jdy_10_front_back.png)
 
 ## List of contents
 * [Concept](#concept)
@@ -21,12 +19,14 @@ The board has 2 main parts:
 ## Wiring
 Full schematic is available at the [EasyEDA project page](https://easyeda.com/michalmonday17/supremeduck_jdy-10). The wiring is equivalent to:  
  
-![wiring_image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/BLE/JDY-10/fritzing_diagram_JDY-10_bb.png)
+![wiring_image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/BLE/JDY-10/supremeDuck_JDY-10_bb.png)
 
 # LEDs behaviour
 The **blue** LED shows connection status of the JDY-10 module. (LED on = connected with app, LED off - not connected).  
 
-The **green** LED is the "builtin led" of Atmega32U4 and lights up for 100ms whenever message was received from the mobile application (e.g. creating constant light effect when mouse is being moved)  
+The **green** LED is the "builtin led" of Atmega32U4 and lights up for 100ms whenever message was received from the mobile application (e.g. creating constant light effect when mouse is being moved). It also flashes once when plugged in.    
+
+![plug in gif](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/BLE/JDY-10/plug_in.gif)
 
 ## How to update
 https://github.com/michalmonday/supremeDuck/wiki/How-to-update
