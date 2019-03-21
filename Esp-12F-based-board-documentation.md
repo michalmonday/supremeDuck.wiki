@@ -1,4 +1,4 @@
-![switch image prog](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/Wifi/front_back.png)
+![switch image prog](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/Wifi/front_back_new.png)
 
 ## List of contents
 * [Concept](#concept)
