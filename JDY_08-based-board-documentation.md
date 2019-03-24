@@ -1,4 +1,4 @@
-![board pics](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/BLE/JDY-08/front_back.png)
+![board pics](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/BLE/JDY-08/front_back_2.png)
 
 ## List of contents
 * [Concept](#concept)
