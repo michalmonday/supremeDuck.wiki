@@ -42,8 +42,6 @@ I've had problem setting the password for pairing, for that reason it is not pro
 Let me know on discord (michalmonday#3687) in case of troubles and we'll most likely fix it.
 
 ## Additional info
-JDY-10 is smaller and works exactly the same (from the perspective of this project) as JDY-08, I'm waiting for the JDY-10 based PCB to arrive (it's smaller but doesn't have a switch).  
-
 JDY-08 module does not expect \r\n (carriage return and new line bytes) at the end of AT commands.  
 JDY-10 does expect \r\n.  
 (It means that "No line ending" option has to be picked in serial monitor for JDY-08 and "Both NL & CR" option has to be picked for JDY-10)  
