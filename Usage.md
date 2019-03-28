@@ -1,4 +1,17 @@
-1. Download and install [this application](https://play.google.com/store/apps/details?id=appinventor.ai_michalmonday17.supremeDuck) on your android mobile.
-2. Plug-in the device to PC, go into bluetooth settings in your mobile, search for the device and pair with it.
-3. Run the application, click "pick device" and choose it from the list.
-4. Click on categories, pick your desired function and run it by pressing "run script".
+### 1. Download and install [this application](https://play.google.com/store/apps/details?id=appinventor.ai_michalmonday17.supremeDuck) on your android mobile. 
+### 2. Plug-in the device to PC.
+
+### 3. Connect with it using smartphone application.  
+If it's **Bluetooth** (HC-06) based version:   
+Go into bluetooth settings in your mobile, search for the device and pair with it (default pin = 3737).  
+Run the application, click "Use bluetooth" button in the top-right corner of the app. Then click "pick device" and choose it from the list.
+
+If it's **BLE** (JDY-10, JDY-08) based version:  
+Run the application, click "Use BLE" button in the top-right corner of the app. Then click "Scan BLE" and wait till the "supremeDuck" device appears in a list.  
+
+If it's **Wifi** (Esp-8266) based version:   
+Go to the Wifi settings of your phone and connect with supremeDuck access point (default password = 37373737).
+Run the application, click "Use Wifi" button in the top-right corner of the app and click "Check connection".
+
+### 4. Click on "categories" button, pick your desired category (e.g. "Youtube", "Download and Execute file") and run it by pressing "run script".
+> You can input the link or youtube video ID in the text box that appears after picking category, you can also use the built-in presets (presets are the key attribute of this project, they make it convenient to use the device because copying/pasting and writing on smartphones is not really comfortable, selecting preset is just simple).  
