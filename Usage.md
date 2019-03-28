@@ -15,6 +15,9 @@ If it's **Wifi** (Esp-8266) based version:
 Go to the Wifi settings of your phone and connect with supremeDuck access point (default password = 37373737).
 Run the application, click "Use Wifi" button in the top-right corner of the app and click "Check connection".
 
+> That's how you can switch between Bluetooth/BLE/Wifi in the application (gif is slowed down)  
+![gif button switching Bluetooth BLE and Wifi](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/random_images/use_bluetooth_ble_wifi.gif)  
+> 
 > Check [this page](https://github.com/michalmonday/supremeDuck/wiki/Device-types-comparison) to see the picture and advantages/disadvantages of Bluetooth/BLE/Wifi versions
 
 ### 4. Click on "categories" button, pick your desired category (e.g. "Youtube", "Download and Execute file") and run it by pressing "run script".
