@@ -9,7 +9,8 @@
 * [Additional info](#additional-info)
 * [EasyEDA project](#easyeda-project)
 * [Parts list](#parts-list)
-* [Resources useful for making such boards](#resources-useful-for-making-such-boards)
+* [Resources useful for making such boards](#resources-useful-for-making-such-boards)  
+* [Sale](#sale)  
 
 ## Concept
 The board has 2 main parts:
@@ -79,3 +80,6 @@ All parts are 0603.
 
 ## Resources useful for making such boards  
 https://github.com/michalmonday/supremeDuck/wiki/Resources-useful-for-making-PCBs
+
+## Sale 
+My website - https://prankingdevice.co.uk
