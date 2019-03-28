@@ -15,5 +15,7 @@ If it's **Wifi** (Esp-8266) based version:
 Go to the Wifi settings of your phone and connect with supremeDuck access point (default password = 37373737).
 Run the application, click "Use Wifi" button in the top-right corner of the app and click "Check connection".
 
+> Check [this page](https://github.com/michalmonday/supremeDuck/wiki/Device-types-comparison) to see the picture and advantages/disadvantages of Bluetooth/BLE/Wifi versions
+
 ### 4. Click on "categories" button, pick your desired category (e.g. "Youtube", "Download and Execute file") and run it by pressing "run script".
 > You can input the link or youtube video ID in the text box that appears after picking category, you can also use the built-in presets (presets are the key attribute of this project, they make it convenient to use the device because copying/pasting and writing on smartphones is not really comfortable, selecting preset is just simple).  
