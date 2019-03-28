@@ -1,3 +1,5 @@
+This page shows how to use device that is already flashed (e.g. if you purchased it from me).  
+
 ### 1. Download and install [this application](https://play.google.com/store/apps/details?id=appinventor.ai_michalmonday17.supremeDuck) on your android mobile. 
 ### 2. Plug-in the device to PC.
 
