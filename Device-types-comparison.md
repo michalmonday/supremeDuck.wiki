@@ -1,5 +1,12 @@
-![image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/boards_comparison_2.jpg)  
-From left: JDY-10 based board (BLE), JDY-08 based board (BLE), HC-06 version with case (Bluetooth), HC-06 version without case (Bluetooth), Esp-12F based board (Wifi), Esp-12F + CJMCU-Beetle (Wifi)
+![image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/boards_comparison_2.jpg)   
+
+From left:   
+1. JDY-10 based board (BLE)  
+2. JDY-08 based board (BLE)  
+3. HC-06 version with case (Bluetooth)  
+4. HC-06 version without case (Bluetooth)  
+5. Esp-12F based board (Wifi)  
+6. Esp-12F + CJMCU-Beetle (Wifi)  
 
 # Wifi
 :heavy_check_mark: Able to run other projects like wifi_ducky or ESPloitV2.  
