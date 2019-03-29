@@ -1,4 +1,8 @@
-The tutorial presents the whole process in detailed way but only for the bluetooth version. [This page](https://github.com/michalmonday/supremeDuck/wiki/How-to-make-wifi-based-version-(Esp8266)) shows some additional info about making wifi based version.
+The tutorial presents the whole process in detailed way but only for the bluetooth version. [This page](https://github.com/michalmonday/supremeDuck/wiki/How-to-make-wifi-based-version-(Esp8266)) shows some additional info about making wifi based version. You may also want to see the documentation of the PCBs I designed:  
+[JDY-10 (BLE) based device](https://github.com/michalmonday/supremeDuck/wiki/JDY_10-based-board-documentation)  
+[JDY-08 (BLE) based device](https://github.com/michalmonday/supremeDuck/wiki/JDY_08-based-board-documentation)  
+[Esp-12F (Wifi) based device](https://github.com/michalmonday/supremeDuck/wiki/Esp-12F-based-board-documentation)  
+These devices are smaller and look better than the end product of this tutorial but require more equipment and effort. There is no step by step guide for making these but all the necessary resources are there.  
 
 # List of contents: 
 * [Prerequisites](#prerequisites)
