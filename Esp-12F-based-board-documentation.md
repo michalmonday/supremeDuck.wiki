@@ -2,6 +2,7 @@
 
 ## List of contents
 * [Concept](#concept)
+* [Dimensions](#dimensions)
 * [Function of the switch](#function-of-the-switch)
 * [Wiring](#wiring)
 * [LEDs behaviour](#leds-behaviour)
@@ -21,6 +22,10 @@ The board has 2 main parts:
 2. Esp-12F wifi module. It makes the communication between Atmega32U4 and mobile application possible.
 
 Essentially it's a board that mimics CJMCU Beetle in [this kind of setup](https://www.youtube.com/watch?v=Utq4C9S3-uI) but is shaped/wired to allow soldering Esp-12F to the back of it. It also has a switch.
+
+## Dimensions
+**PCB:** 16x28.3mm (1.6mm thickness, I'd pick lower thickness but Esp-12F generates a lot of heat)   
+**Whole device length:** 44.7mm  
 
 ## Function of the switch
 If you are familiar with [wifi_ducky](https://github.com/spacehuhn/wifi_ducky) project you probably know that in order to update the Esp-12F bin file it is required to upload a [separate/special](https://gist.github.com/spacehuhn/b2b7d897550bc07b26da8464fa7f4b36) code to Atmega32U4, meaning that a single update requires 3 actions:  
