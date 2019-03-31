@@ -2,6 +2,7 @@
 
 ## List of contents
 * [Concept](#concept)
+* [Dimensions](#dimensions)
 * [Wiring](#wiring)
 * [LEDs behaviour](#leds-behaviour)
 * [How to update](#how-to-update)
@@ -16,6 +17,10 @@
 The board has 2 main parts:
 1. Atmega32U4 chip (the same chip found in boards like Arduino Pro Micro, CJMCU Beetle or Malduino). It is responsible for typing keystrokes.
 2. JDY-10 BLE module. It makes the communication between Atmega32U4 and mobile application possible.
+
+## Dimensions
+**PCB:** 14x22.5mm  
+**Whole device length:** to be added (I've sent the only prototype to someone...), estimated to be 38.8mm.  
 
 ## Wiring
 Full schematic is available at the [EasyEDA project page](https://easyeda.com/michalmonday17/supremeduck_jdy-10). The wiring is equivalent to:  
