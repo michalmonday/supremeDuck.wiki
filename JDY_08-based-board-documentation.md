@@ -2,6 +2,7 @@
 
 ## List of contents
 * [Concept](#concept)
+* [Dimensions](#dimensions)
 * [Function of the switch](#function-of-the-switch)
 * [Wiring](#wiring)
 * [LEDs behaviour](#leds-behaviour)
@@ -17,6 +18,9 @@
 The board has 2 main parts:
 1. Atmega32U4 chip (the same chip found in boards like Arduino Pro Micro, CJMCU Beetle or Malduino). It is responsible for typing keystrokes.
 2. JDY-08 BLE module. It makes the communication between Atmega32U4 and mobile application possible.
+
+## Dimensions
+**PCB:** 14x22.5mm
 
 ## Function of the switch
 Flipping switch to "Prog" side allows the user to input "AT" commands through serial monitor in Arduino IDE. In that case switch connects pin 3 of Arduino Pro Micro to GND. When switch is flipped to "Work" side it connects GND to GND (so nothing happens).  
