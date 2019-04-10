@@ -10,7 +10,7 @@ From left:
 
 # Wifi
 :heavy_check_mark: Able to run other projects like wifi_ducky or ESPloitV2.  
-:heavy_check_mark: Range is higher than BLE (at least 18 meters when I tested it)  
+:heavy_check_mark: Range is higher than BLE (at least 15 meters when I tested it)  
 :zap: Occasional lag spikes in mouse movement especially shortly after connecting with access point (it doesn't happen with bluetooth or BLE versions), I'd say it's less reliable than Bluetooth and BLE versions because of that.  
 :zap: More complex updating (requires uploading code to Esp by using NodeMCU Flasher).  
 :zap: Mobile data has to be disabled on the smartphone, meaning that "Preview" feature and in-built web browser use is not straightforward. The same applies to using ducky script presets hosted on Github.  
@@ -23,7 +23,7 @@ From left:
 > JDY-10 based board is smaller than JDY-08 but doesn't have a switch (that can be used to send AT commands conveniently, but it's just an additional feature, not required for operation of supremeDuck in any way).  
 
 :zap: Lack of pairing password.  
-:zap: Range is low (around 6 meters)  
+:zap: Range is low (around 10 meters)  
 
 # Bluetooth
 :heavy_check_mark: Easy updating (Arduino code only + mobile app), bluetooth module firmware is untouched.   
