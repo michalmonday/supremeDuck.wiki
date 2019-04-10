@@ -2,7 +2,7 @@
 
 ## List of contents
 * [Concept](#concept)
-* [Dimensions](#dimensions)
+* [Dimensions and range](#dimensions-and-range)
 * [Wiring](#wiring)
 * [LEDs behaviour](#leds-behaviour)
 * [How to update](#how-to-update)
@@ -18,9 +18,10 @@ The board has 2 main parts:
 1. Atmega32U4 chip (the same chip found in boards like Arduino Pro Micro, CJMCU Beetle or Malduino). It is responsible for typing keystrokes.
 2. JDY-10 BLE module. It makes the communication between Atmega32U4 and mobile application possible.
 
-## Dimensions
+## Dimensions and range
 **PCB:** 14x22.5mm  
 **Whole device length:** to be added (I've sent the only prototype to someone...), estimated to be 38.8mm.  
+**Range:** ~10 meters (see [Issues](#issues) for more info)  
 
 ## Wiring
 Full schematic is available at the [EasyEDA project page](https://easyeda.com/michalmonday17/supremeduck_jdy-10). The wiring is equivalent to:  
@@ -38,6 +39,13 @@ The **green** LED is the "builtin led" of Atmega32U4 and lights up for 100ms whe
 https://github.com/michalmonday/supremeDuck/wiki/How-to-update
 
 ## Issues  
+#### Small range
+Small range (up to around 10 meters) can be seen as an issue. In the first design I placed the metal header pins inder the antenna which decreased the range to around 5 meters. Distancing the JDY-10 from the main board (which can be seen on the lower device on image below) increased the range to some extent.  
+![distanced](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/BLE/JDY-10/distanced_version.jpg)  
+
+I decided to modify the PCB design and move the JDY-10 so the antenna is positioned outside of the main board.  
+
+#### Lack of pairing password
 I've had problem setting the password for pairing, for that reason it is not protected by password/pin. There is option to change the password through application which will activate the password authentication (disabled by default), you can try it yourself, if it works - it works, if it doesn't and you can't connect anymore with the module then it is necessary to use AT command (AT+ISCEN0) to disable password authentication. To input that command do the following:  
 -flip the switch towards "Prog" side and plug-in device  
 -open Arduino IDE and pick "Tools->Serial Monitor"  
