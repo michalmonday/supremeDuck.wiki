@@ -23,7 +23,7 @@ The board has 2 main parts:
 **PCB:** 16x23.5mm (0.8mm thickness)  
 **Whole device length:** 39.8mm  
 ~~**Range:** 6 meters (if I wasn't a moron and didn't put headers under antenna then it would be higher...)~~  
-**Range:** 12 meters (there's around 2mm distance between the main board and JDY-08 which increases the range)        
+**Range:** ~10 meters (see [Issues](#issues) for more info)      
 
 ## Function of the switch
 Flipping switch to "Prog" side allows the user to input "AT" commands through serial monitor in Arduino IDE. In that case switch connects pin 3 of Arduino Pro Micro to GND. When switch is flipped to "Work" side it connects GND to GND (so nothing happens).  
@@ -48,6 +48,11 @@ Both leds blink after pluggin-in the device (green LED showing that the code is 
 https://github.com/michalmonday/supremeDuck/wiki/How-to-update
 
 ## Issues  
+#### Small range
+Small range (up to around 10 meters) can be seen as an issue. In the first design I placed the metal header pins inder the antenna which decreased the range to around 5 meters. Distancing the JDY-08 from the main board (see image below) increased the range to some extent.  
+![distanced](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/BLE/JDY-08/distanced_version.jpg)  
+
+#### Lack of pairing password
 I've had problem setting the password for pairing, for that reason it is not protected by password/pin. There is option to change the password through application which will activate the password authentication (disabled by default), you can try it yourself, if it works - it works, if it doesn't and you can't connect anymore with the module then it is necessary to use AT command (AT+ISCEN0) to disable password authentication. To input that command do the following:  
 -flip the switch towards "Prog" side and plug-in device  
 -open Arduino IDE and pick "Tools->Serial Monitor"  
