@@ -22,8 +22,7 @@ The board has 2 main parts:
 ## Dimensions and range
 **PCB:** 16x23.5mm (0.8mm thickness)  
 **Whole device length:** 39.8mm  
-~~**Range:** 6 meters (if I wasn't a moron and didn't put headers under antenna then it would be higher...)~~  
-**Range:** ~10 meters (see [Issues](#issues) for more info)      
+**Range:** around 5 meters (see [Issues](#issues) for more info)      
 
 ## Function of the switch
 Flipping switch to "Prog" side allows the user to input "AT" commands through serial monitor in Arduino IDE. In that case switch connects pin 3 of Arduino Pro Micro to GND. When switch is flipped to "Work" side it connects GND to GND (so nothing happens).  
@@ -49,7 +48,7 @@ https://github.com/michalmonday/supremeDuck/wiki/How-to-update
 
 ## Issues  
 #### Small range
-Small range (up to around 10 meters) can be seen as an issue. In the first design I placed the metal header pins inder the antenna which decreased the range to around 5 meters. Distancing the JDY-08 from the main board (see image below) increased the range to some extent.  
+Small range (up to around 5 meters) can be seen as an issue. In the first design I placed the metal header pins inder the antenna which decreased the range. Distancing the JDY-08 from the main board (see image below) increased the range to some extent.  
 ![distanced](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/BLE/JDY-08/distanced_version.jpg)  
 
 #### Lack of pairing password
