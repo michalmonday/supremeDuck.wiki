@@ -26,7 +26,7 @@ Essentially it's a board that mimics CJMCU Beetle in [this kind of setup](https:
 ## Dimensions and range
 **PCB:** 16x28.3mm (1.6mm thickness, I'd pick lower thickness but Esp-12F generates a lot of heat)   
 **Whole device length:** 44.7mm  
-**Range:** at least 18m when I tested it
+**Range:** 14 meters  
 
 ## Function of the switch
 If you are familiar with [wifi_ducky](https://github.com/spacehuhn/wifi_ducky) project you probably know that in order to update the Esp-12F bin file it is required to upload a [separate/special](https://gist.github.com/spacehuhn/b2b7d897550bc07b26da8464fa7f4b36) code to Atmega32U4, meaning that a single update requires 3 actions:  
