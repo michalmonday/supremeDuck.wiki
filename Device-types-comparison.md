@@ -1,7 +1,7 @@
 ![image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/boards_comparison_2.jpg)   
 
 From left:   
-1. JDY-10 based board (BLE)  
+1. JDY-10 based board (BLE)  (old version, the new one has antenna positioned "outside") 
 2. JDY-08 based board (BLE)  
 3. HC-06 version with case (Bluetooth)  
 4. HC-06 version without case (Bluetooth)  
