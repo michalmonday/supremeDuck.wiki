@@ -25,7 +25,7 @@ From left:
 :heavy_check_mark: Range of JDY-10 based device is not bad (around 14 meters in the open field) 
 
 :zap: Lack of pairing password.  
-:zap: Range of JDY-08 is low (around 5 meters)
+:zap: Range of JDY-08 based board is low (around 5 meters)
 
 # Bluetooth
 :heavy_check_mark: Easy updating (Arduino code only + mobile app), bluetooth module firmware is untouched.   
