@@ -18,6 +18,12 @@ The board has 2 main parts:
 1. Atmega32U4 chip (the same chip found in boards like Arduino Pro Micro, CJMCU Beetle or Malduino). It is responsible for typing keystrokes.
 2. JDY-10 BLE module. It makes the communication between Atmega32U4 and mobile application possible.
 
+In the previous designs of this board the antenna was positioned over metal pins like this:  
+<img src="https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/BLE/JDY-10/jdy_10_front_back_old.png" width=200 />  
+That decreased the range of it so I decided to move the JDY-10 to the back (so the antenna is positioned "outside") which improved the range a lot. It doesn't look as compact and nice as before but the functionality is priority in this case.    
+
+
+
 ## Dimensions and range
 **PCB:** 14x22.5mm  
 **Whole device:** 14x46mm    
@@ -89,4 +95,5 @@ All parts are 0603.
 https://github.com/michalmonday/supremeDuck/wiki/Resources-useful-for-making-PCBs
 
 ## Sale 
-My website - http://prankingdevice.co.uk
+My website - http://prankingdevice.co.uk  
+Tindie - https://www.tindie.com/products/michalmonday/ble-badusb-jdy-10/  
