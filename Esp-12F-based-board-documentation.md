@@ -121,7 +121,10 @@ The switch also can be reprogrammed to do something different, it connects pin 3
 ```cpp
 pinMode(3, INPUT_PULLUP);
 if (digitalRead(3) == LOW ) { 
-// switch_on, programming mode
+// switch is on, programming mode
+}
+else{
+// switch is off, working mode
 }
 ```
 
