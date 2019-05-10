@@ -137,6 +137,8 @@ It is a good idea to use microscope to check the position of the Atmega32U4 chip
 
 ![chip position image 2](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/chip_position_2.jpg)  
 
+In the video I placed solder paste on a piece of paper. It is better to put it on a piece of plastic like credit card (because paper soaks the moisture, making the paste dry quicker).  
+
 ## EasyEDA project
 https://easyeda.com/michalmonday17/supremeduck_wifi  
 ![image easyeda design](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/Wifi/easyeda_design.png)
