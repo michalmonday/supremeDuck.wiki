@@ -1,11 +1,11 @@
 ![image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/boards_comparison_2.jpg)   
 
 From left:   
-1. JDY-10 based board (BLE)  (old version, the new one has antenna positioned "outside") 
-2. JDY-08 based board (BLE)  
+1. [JDY-10 based board](https://github.com/michalmonday/supremeDuck/wiki/JDY_10-based-board-documentation) (BLE)  (old version, the new one has antenna positioned "outside") 
+2. [JDY-08 based board](https://github.com/michalmonday/supremeDuck/wiki/JDY_08-based-board-documentation) (BLE)  
 3. HC-06 version with case (Bluetooth)  
 4. HC-06 version without case (Bluetooth)  
-5. Esp-12F based board (Wifi)  
+5. [Esp-12F based board](https://github.com/michalmonday/supremeDuck/wiki/Esp-12F-based-board-documentation) (Wifi)  
 6. Esp-12F + CJMCU-Beetle (Wifi)  
 
 # Wifi
@@ -20,12 +20,10 @@ From left:
 # BLE
 :heavy_check_mark: Easy updating (Arduino code + mobile app), BLE module firmware stays untouched.  
 :heavy_check_mark: The boards are small.  
-> JDY-10 based board is smaller than JDY-08 but doesn't have a switch (that can be used to send AT commands conveniently, but it's just an additional feature, not required for operation of supremeDuck in any way).  
+:zap: Lack of pairing password.   
 
-:heavy_check_mark: Range of JDY-10 based device is not bad (around 14 meters in the open field) 
-
-:zap: Lack of pairing password.  
-:zap: Range of JDY-08 based board is low (around 5 meters)
+### Differences between JDY-08 and JDY-10 based devices
+JDY-10 based device has better range (:heavy_check_mark: around 14 meters in the open field) as compared to JDY-08 based one (:zap: around 5 meters). JDY-10 based board is thinner and longer than JDY-08. JDY-10 version doesn't have a switch like JDY-08 version (that can be used to send AT commands conveniently, but it's just an additional feature, not required for operation of supremeDuck in any way).  
 
 # Bluetooth
 :heavy_check_mark: Easy updating (Arduino code only + mobile app), bluetooth module firmware is untouched.   
