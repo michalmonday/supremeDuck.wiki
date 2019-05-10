@@ -27,7 +27,7 @@ That decreased the range of it so I decided to move the JDY-10 to the back (so t
 ## Dimensions and range
 **PCB:** 14x22.5mm  
 **Whole device:** 14x46mm    
-**Range:** Up to 14 meters in an open field. (see [Issues](#issues) for more info)  
+**Range:** Up to 14 meters in an open field.   
 
 ## Wiring
 Full schematic is available at the [EasyEDA project page](https://easyeda.com/michalmonday17/supremeduck_jdy-10). The wiring is equivalent to:  
