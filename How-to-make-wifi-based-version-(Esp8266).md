@@ -54,7 +54,7 @@ Press `Config` and click on the cog icon to load the file, check the correspondi
 Press `Advanced` and select `115200` Baudrate, `4MByte` Flash size, `80MHz` Flash speed and `DIO` SPI Mode.  
 Press `Operation` and finally press `Flash(F)`  
 
-> Note: The bin file was generated using [Esp8266.ino](https://github.com/michalmonday/supremeDuck/blob/master/source/Esp8266%20version%20stuff/Esp8266.ino) file using `Arduino IDE -> Sketch -> Export compiled Binary`, you could as well upload the Esp8266.ino file, however it would have to be uploaded directly to the wifi module, not through the Atmega32u4 (which is the advantage of using Esp8266Flasher program and bin file).
+> Note: The bin file was generated using [Esp8266.ino](https://github.com/michalmonday/supremeDuck/blob/master/source/Esp8266%20version%20stuff/Esp8266/Esp8266.ino) file using `Arduino IDE -> Sketch -> Export compiled Binary`, you could as well upload the Esp8266.ino file, however it would have to be uploaded directly to the wifi module, not through the Atmega32u4 (which is the advantage of using Esp8266Flasher program and bin file).
 
 ### 6. Plug-out the device, flip the switch and plug it back in.  
 The device should be in working order now. You could check [this video](https://www.youtube.com/watch?v=9ymxGS2ZTC8&index=10&t=1s&list=PLnVVAaZSdNGtcMunS1_Wy3smTZLlzIaV2) to see how to use it instead of the initial bluetooth version.
