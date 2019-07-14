@@ -39,7 +39,7 @@ It should look like this after uncommenting:
 ```cpp
 #define WIFI_DUCKY_SETUP
 ```
-Choose Tools -> Board -> Arduino Leonardo (for Atmega32u4 boards that operate on 5V, e.g. [Esp12F based boards](https://github.com/michalmonday/supremeDuck/wiki/Esp-12F-based-board-documentation))  
+Select **Tools -> Board -> Arduino Leonardo** (for Atmega32u4 boards that operate on 5V, e.g. [Esp12F based boards](https://github.com/michalmonday/supremeDuck/wiki/Esp-12F-based-board-documentation))  
 (If the board operates on 3.3V then use setting from [Sparkfun plugin](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide#installing-windows) or [Malduino plugin](https://malduino.com/wiki/doku.php?id=setup:elite), both will allow to pick 3.3V version).
 
 
