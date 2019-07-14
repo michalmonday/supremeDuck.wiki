@@ -30,7 +30,7 @@ If the Atmega32u4 board operates on 5V (instead of 3.3V) then a [voltage step-do
 
 ![wiring image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/wifi_guide_images/wifi_supremeDuck_with_switch_bb.png)  
 
-### 2. Open the supremeDuck.ino code in Arduino IDE (make sure to download the [whole folder](https://github.com/michalmonday/supremeDuck/blob/master/source/supremeDuck/supremeDuck.ino), I suggest to download/clone the whole repository), uncomment line shown below and upload the code.  
+### 2. Open the supremeDuck.ino code in Arduino IDE (make sure to download the [whole folder](https://github.com/michalmonday/supremeDuck/blob/master/source/supremeDuck/), I suggest to download/clone the whole repository), uncomment line shown below and upload the code.  
 The line to uncomment is:
 ```cpp
 //#define WIFI_DUCKY_SETUP
