@@ -45,6 +45,9 @@ The **green** LED is the "builtin led" of Atmega32U4 and lights up for 100ms whe
 https://github.com/michalmonday/supremeDuck/wiki/How-to-update
 
 ## Issues  
+#### Works only with Bluetooth 4.0
+It doesn't work with Bluetooth 4.2. Make sure to check specification of your phone if you consider using it.  
+
 #### Lack of pairing password
 I've had problem setting the password for pairing, for that reason it is not protected by password/pin. There is option to change the password through application which will activate the password authentication (disabled by default), you can try it yourself, if it works - it works, if it doesn't and you can't connect anymore with the module then it is necessary to use AT command (AT+ISCEN0) to disable password authentication. To input that command do the following:  
 -flip the switch towards "Prog" side and plug-in device  
