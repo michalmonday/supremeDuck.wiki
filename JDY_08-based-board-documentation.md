@@ -47,6 +47,9 @@ Both leds blink after pluggin-in the device (green LED showing that the code is 
 https://github.com/michalmonday/supremeDuck/wiki/How-to-update
 
 ## Issues  
+#### Works only with Bluetooth 4.0
+It doesn't work with Bluetooth 4.2. Make sure to check specification of your phone if you consider using it.  
+
 #### Small range
 Small range (up to around 5 meters) can be seen as an issue. In the first design I placed the metal header pins inder the antenna which decreased the range. Distancing the JDY-08 from the main board (see image below) increased the range to some extent.  
 ![distanced](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/BLE/JDY-08/distanced_version.jpg)  
