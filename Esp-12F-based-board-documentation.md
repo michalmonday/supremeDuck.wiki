@@ -96,10 +96,8 @@ void loop()
     Serial.write((uint8_t)Serial1.read());
   }
 
-  if(Serial.available()){
-    while(Serial.available()){
-      Serial1.write((uint8_t)Serial.read());
-    }
+  while(Serial.available()){
+    Serial1.write((uint8_t)Serial.read());
   }
 }
 ```
