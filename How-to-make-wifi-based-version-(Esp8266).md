@@ -30,8 +30,8 @@ If the Atmega32u4 board operates on 5V (instead of 3.3V) then a [voltage step-do
 
 ![wiring image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/wifi_guide_images/wifi_supremeDuck_with_switch_bb.png)  
 
-### 2. Open the supremeDuck.ino code in Arduino IDE (make sure to download the [whole folder](https://github.com/michalmonday/supremeDuck/blob/master/source/supremeDuck/), I suggest to download/clone the whole repository), uncomment line shown below and upload the code.  
-The line to uncomment is:
+### 2. Open the supremeDuck.ino code in Arduino IDE (make sure to download the [whole folder](https://github.com/michalmonday/supremeDuck/blob/master/source/supremeDuck/), I suggest to download/clone the [whole repository](https://github.com/michalmonday/supremeDuck/archive/master.zip)), uncomment line shown below and upload the code.  
+The line to uncomment is located in [Definitions.h](https://github.com/michalmonday/supremeDuck/blob/master/source/supremeDuck/Definitions.h) file and looks like this:
 ```cpp
 //#define WIFI_DUCKY_SETUP
 ```
@@ -47,7 +47,9 @@ Select **Tools -> Board -> Arduino Leonardo** (for Atmega32u4 boards that operat
 The code uploaded in step 2 will make sure that the Esp8266 code uploaded using this program will reach Esp8266 even that it's not directly connected to PC (it's connected through the board with Atmega32U4).
 
 ### 4. Flip the switch to create connection between A2 and GND (switch would have to be flipped to the left on the wiring image above) and plug the device to PC.  
-This will tell Atmega32u4 to pass all the data from USB to the Esp8266, it will allow Esp8266 to be programmed. After plugging-in it should blink 3 times (just to let you know that it entered this mode).  
+This will tell Atmega32u4 to pass all the data from USB to the Esp8266, it will allow Esp8266 to be programmed. After plugging-in it should blink 3 times (just to let you know that it entered this mode).
+
+![switch-image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/Wifi/switch_prog.png)  
 
 ### 5. Open the Esp8266Flasher program, load this [bin file](https://github.com/michalmonday/supremeDuck/blob/master/source/Esp8266%20version%20stuff/Esp8266.bin) and flash it.
 Pick the COM port corresponding to the connected device.  
@@ -60,4 +62,6 @@ Press `Operation` and finally press `Flash(F)`
 ### 6. Plug-out the device, flip the switch and plug it back in.  
 The device should be in working order now. You could check [this video](https://www.youtube.com/watch?v=9ymxGS2ZTC8&index=10&t=1s&list=PLnVVAaZSdNGtcMunS1_Wy3smTZLlzIaV2) to see how to use it instead of the initial bluetooth version.
 Please let me know on discord (michalmonday#3687) if you encounter any problems while following this guide.
+
+![switch-image](https://raw.githubusercontent.com/michalmonday/files/master/supremeDuck/resources/repository%20stuff/PCBs/Wifi/switch_work.png) 
 
