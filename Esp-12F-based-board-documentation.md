@@ -77,8 +77,8 @@ https://github.com/michalmonday/supremeDuck/wiki/How-to-update
 To use this board with other projects it is required to upload the sketch below to it:
 
 ```cpp
-int program_pin = 2 // 2 of Arduino Pro Micro, SDA, PD1 (19 of Atmega32u4) - pin controlling the state of GPIO 0 (Esp-12F pin)
-int enable_pin = 20 // 20 of Arduino Pro Micro, A2, PF5 (38 of Atmega32u4) - pin controlling state of "EN" (Esp-12F pin)
+int program_pin = 2; // 2 of Arduino Pro Micro, SDA, PD1 (19 of Atmega32u4) - pin controlling the state of GPIO 0 (Esp-12F pin)
+int enable_pin = 20; // 20 of Arduino Pro Micro, A2, PF5 (38 of Atmega32u4) - pin controlling state of "EN" (Esp-12F pin)
 
 void setup()
 {
