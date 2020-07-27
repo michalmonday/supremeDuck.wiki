@@ -19,7 +19,7 @@ Additional Arduino Uno or Arduino Pro Micro board is required which will be used
 > SCK is pin 15 of Arduino Pro Micro, 9 of Atmega32u4   
 > MI (MISO) is pin 14 of Arduino Pro Micro, 11 of Atmega32u4   
 > MO (MOSI) is pin 16 of Arduino Pro Micro, 10 of Atmega32u4   
-> RST is pin RST of Arduino Pro Micro, 30 of Atmega32u4 (notice that it is the only pin that isn't connected to its' counterpart)  
+> RST is pin RST of Arduino Pro Micro, 13 of Atmega32u4 (notice that it is the only pin that isn't connected to its' counterpart)  
 
 4. Plug-in the programmer board to your PC and select:  
 **Tools -> Board -> "Arduino Leonardo"**  
