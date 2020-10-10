@@ -12,7 +12,8 @@ If it's **BLE** (JDY-10, JDY-08) based version:
 Run the application, click "Use BLE" button in the top-right corner of the app. Then click "Scan BLE" and wait till the "supremeDuck" device appears in a list.  
 
 If it's **Wifi** (Esp-8266) based version:   
-Go to the Wifi settings of your phone and connect with supremeDuck access point (default password = 37373737).
+Go to the Wifi settings of your phone and connect with supremeDuck access point (default password = 37373737).  
+Disable mobile data.  
 Run the application, click "Use Wifi" button in the top-right corner of the app and click "Check connection".
 
 > That's how you can switch between Bluetooth/BLE/Wifi in the application (gif is slowed down)  
