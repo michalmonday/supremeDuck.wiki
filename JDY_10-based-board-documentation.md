@@ -98,5 +98,5 @@ All parts are 0603.
 https://github.com/michalmonday/supremeDuck/wiki/Resources-useful-for-making-PCBs
 
 ## Sale 
-My website - http://prankingdevice.co.uk  
+My website - http://monday.pythonanywhere.com/  
 Tindie - https://www.tindie.com/products/michalmonday/ble-badusb-jdy-10/  
