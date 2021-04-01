@@ -171,5 +171,5 @@ All parts are 0603 except zener diodes that are 1206 (I couldn't find smaller on
 https://github.com/michalmonday/supremeDuck/wiki/Resources-useful-for-making-PCBs
 
 ## Sale
-My website - http://monday.pythonanywhere.com/
+My website - http://monday.pythonanywhere.com/  
 Tindie - https://www.tindie.com/products/michalmonday/wifi-badusb/  
