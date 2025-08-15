@@ -38,3 +38,19 @@ After:
 
 Then the software can be flashed by following steps from 2 to 6 in the following guide:
 https://github.com/michalmonday/supremeDuck/wiki/How-to-make-wifi-based-version-(Esp8266)
+
+
+
+Resources I found useful:  
+<img alt="image" src="https://github.com/user-attachments/assets/ce43f91d-571e-4b14-b78a-cd83f75459b2" />
+<img alt="image" src="https://github.com/user-attachments/assets/205e20e4-f083-484f-9dd4-80317bb18b9b" />
+<img alt="image" src="https://github.com/user-attachments/assets/8748579d-d63d-4c97-b2e4-428b0822ca7d" />
+
+CJMCU3212 schematic:  
+<img alt="image" src="https://github.com/user-attachments/assets/34cebdca-5390-4103-96c0-05c54aa21577" />
+
+Wifi-based supremeDuck wiring:  
+<img alt="wifi_supremeDuck_with_switch_bb" src="https://github.com/user-attachments/assets/f71e5115-60a3-47d9-9e85-c9eae1dc83a5" />
+
+https://github.com/michalmonday/supremeDuck/wiki/Esp-12F-based-board-documentation
+
