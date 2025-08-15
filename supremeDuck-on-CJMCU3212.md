@@ -13,7 +13,7 @@ Steps:
 <img alt="image" src="https://github.com/user-attachments/assets/e6d878f7-31f4-43b9-b8d1-72279d654cbd" />
 <img alt="image" src="https://github.com/user-attachments/assets/6c17f0b5-18d2-45aa-9c0b-a7729d258dc9" />
 
-5. Comment-out 2 lines and uncomment 2 lines in "Definitions.h" file.
+5. Comment-out 2 lines and uncomment 2 lines in [Definitions.h](https://github.com/michalmonday/supremeDuck/blob/master/source/supremeDuck/Definitions.h) file.
 
 Before:
 ```cpp
